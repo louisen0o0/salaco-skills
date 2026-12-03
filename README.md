@@ -71,3 +71,5 @@ Covers Apple App Review only. Mainland-China filing and other local regulatory r
 ---
 
 Made by SALACO · https://salaco.dev · MIT License
+
+<a href="https://indielaunch.dev/?ref=badge" target="_blank" rel="noopener"><img src="https://indielaunch.dev/badges/indielaunch-light.svg" alt="Featured on IndieLaunch" width="200" height="54" /></a>
